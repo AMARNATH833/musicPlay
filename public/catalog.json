@@ -1,0 +1,42 @@
+{
+  "name": "SoundWave Starter Catalog",
+  "description": "Replace or extend these entries with your own online MP3/OGG/M4A stream URLs, or host this JSON anywhere.",
+  "tracks": [
+    {
+      "id": "starter-1",
+      "title": "SoundHelix Song 1",
+      "artist": "T. Schürger",
+      "album": "Electronic Demos",
+      "durationSec": 372,
+      "genre": "Electronic",
+      "streamUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+    },
+    {
+      "id": "starter-2",
+      "title": "SoundHelix Song 2",
+      "artist": "T. Schürger",
+      "album": "Electronic Demos",
+      "durationSec": 425,
+      "genre": "Ambient",
+      "streamUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+    },
+    {
+      "id": "starter-3",
+      "title": "SoundHelix Song 3",
+      "artist": "T. Schürger",
+      "album": "Electronic Demos",
+      "durationSec": 344,
+      "genre": "Synth",
+      "streamUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+    },
+    {
+      "id": "starter-4",
+      "title": "SoundHelix Song 4",
+      "artist": "T. Schürger",
+      "album": "Electronic Demos",
+      "durationSec": 302,
+      "genre": "Downtempo",
+      "streamUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+    }
+  ]
+}
